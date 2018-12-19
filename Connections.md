@@ -1,5 +1,8 @@
-Connections a
 
+The 4 Servos are connected to pins  18 19 22 23, the Led in D32
+
+You can change using define.h file
+...
 #ifndef _DEFINES_H
 #define _DEFINES_H
 // ================================================================
@@ -8,6 +11,7 @@ Connections a
 #define WS_STATIC_IP   // WS_STATIC_IP for easy test
 #define PIN_LED_INT  2 // LED_BUILTIN  blue led inside pcb, flash when web server recive data
 #define BUILTIN_LED  2  // backward compatibility
+#define LED  32  //  external led
 
 // #define PIN_BUZER 12 // not used
 
@@ -28,3 +32,4 @@ Connections a
 #define WIFIMODE_AP 2 // 1 workstation, 2= accesspoint
 
 #endif
+...
