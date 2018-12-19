@@ -21,12 +21,9 @@ You can change using define.h file
 #define PIN_SERVO_1  19   // Servo arm 1
 #define PIN_SERVO_2  22   // servo arm 2
 #define PIN_SERVO_3  23   // Servo fingers
-
+// for split time internal web server and servos 
 #define TIMMER_INTERVAL  1000000
-//#define MOTOR_INTERVAL 1000000 // un segundo timmer  
-//#define MOTOR_INTERVAL 10000000 // diez segundos
-//#define MOTOR_INTERVAL 20000000 // diez segundos
-//#define MOTOR_INTERVAL 60000000 // MINUTO
+
 
 #define WIFIMODE_WS 1 // 1 workstation, 2= accesspoint
 #define WIFIMODE_AP 2 // 1 workstation, 2= accesspoint
