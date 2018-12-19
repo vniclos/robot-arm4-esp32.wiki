@@ -6,3 +6,5 @@
 * Soldering pencil
 * Tin
 * PCB 5x7 ctm (3x2 inch)
+
+![arm robot 4x](https://github.com/vniclos/robot-arm4-esp32/blob/master/img/armrobot%20acrilic.jpg)
