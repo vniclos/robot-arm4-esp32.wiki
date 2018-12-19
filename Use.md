@@ -1,0 +1,3 @@
+First start the kit is configured as Access point and pwk 123456789, and automatic open config wifi page, you can change for connection to your wifi or keep as access point, change password .....
+
+In the next connection the you show root page where you can move your robot
